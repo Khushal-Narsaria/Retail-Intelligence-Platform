@@ -1,5 +1,9 @@
 # Retail Intelligence Platform
 
+[**Explore retail data ↗**](https://khushal-narsaria.github.io/Retail-Intelligence-Platform/) · [Run it](#run-it) · [What it does](#what-it-does) · [Portfolio](https://khushal-narsaria.github.io/)
+
+Follow a sales question from its SQL query to the resulting table. The evaluation compares answers against 70 hand-written reference queries on the same retail data.
+
 ![tests](https://github.com/Khushal-Narsaria/Retail-Intelligence-Platform/actions/workflows/ci.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.12-blue)
 ![sql](https://img.shields.io/badge/SQL-DuckDB-yellow)
@@ -8,8 +12,6 @@
 ![license](https://img.shields.io/badge/license-MIT-green)
 
 One million real retail transactions turned into a SQL warehouse, customer and returns analysis, a repeat-purchase model, demand forecasts, a stock simulation, product recommendations and a text-to-SQL assistant, served by an API and a dashboard.
-
-**Live demo:** https://khushal-narsaria.github.io/Retail-Intelligence-Platform/
 
 ![Overview](docs/img/overview.png)
 
